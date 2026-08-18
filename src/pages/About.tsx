@@ -61,7 +61,7 @@ const About = () => {
                 Hi, I'm <span className="text-gradient">Bolu Oladipo</span>
               </h3>
               <p className="text-muted-foreground leading-relaxed">
-                I'm a full-stack developer with over 5 years of experience building web and mobile applications. 
+                I'm a full-stack developer with over 3 years of experience building web and mobile applications. 
                 Based in Lagos, Nigeria, I specialize in creating exceptional digital experiences using modern 
                 technologies like React, Next.js, and React Native.
               </p>
