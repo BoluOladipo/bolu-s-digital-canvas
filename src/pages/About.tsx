@@ -61,9 +61,10 @@ const About = () => {
                 Hi, I'm <span className="text-gradient">Bolu Oladipo</span>
               </h3>
               <p className="text-muted-foreground leading-relaxed">
-                I'm a full-stack developer with over 3 years of experience building web and mobile applications. 
-                Based in Lagos, Nigeria, I specialize in creating exceptional digital experiences using modern 
-                technologies like React, Next.js, and React Native.
+                I'm the CEO and Founder of Nous Technologies Limited, a software development and digital
+                solutions company. I'm also a full-stack developer with over 3 years of experience building
+                web and mobile applications. Based in Lagos, Nigeria, I create digital experiences using
+                modern technologies like React, Next.js, and React Native.
               </p>
               <p className="text-muted-foreground leading-relaxed">
                 My journey in tech started with a curiosity about how things work on the web. Today, I've had 
